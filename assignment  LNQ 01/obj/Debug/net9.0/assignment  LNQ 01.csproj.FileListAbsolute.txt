@@ -1,0 +1,14 @@
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\obj\Debug\net9.0\assignment  LNQ 01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\obj\Debug\net9.0\assignment  LNQ 01.AssemblyInfoInputs.cache
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\obj\Debug\net9.0\assignment  LNQ 01.AssemblyInfo.cs
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\obj\Debug\net9.0\assignment  LNQ 01.csproj.CoreCompileInputs.cache
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\bin\Debug\net9.0\assignment  LNQ 01.exe
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\bin\Debug\net9.0\assignment  LNQ 01.deps.json
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\bin\Debug\net9.0\assignment  LNQ 01.runtimeconfig.json
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\bin\Debug\net9.0\assignment  LNQ 01.dll
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\bin\Debug\net9.0\assignment  LNQ 01.pdb
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\obj\Debug\net9.0\assignment  LNQ 01.dll
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\obj\Debug\net9.0\refint\assignment  LNQ 01.dll
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\obj\Debug\net9.0\assignment  LNQ 01.pdb
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\obj\Debug\net9.0\assignment  LNQ 01.genruntimeconfig.cache
+C:\Users\abody\OneDrive\Desktop\assignment  LNQ 01\assignment  LNQ 01\obj\Debug\net9.0\ref\assignment  LNQ 01.dll
